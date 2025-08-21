@@ -1,0 +1,97 @@
+.features {
+  margin-top: 60px;
+  &-title {
+    font-family: "Oxygen", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 2px;
+    text-align: center;
+    &-wrapper {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 16px;
+    }
+  }
+  &-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    border: 1px solid #ddd;
+  }
+  &-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  &-card {
+    width: 100%;
+    margin-top: 23px;
+    min-height: 280px;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    color: white;
+    padding: 20px 20px 15px 20px;
+    p:nth-of-type(1) {
+      font-family: "Lora", sans-serif;
+      font-weight: 400;
+      font-size: 27px;
+      margin-bottom: 7px;
+    }
+    p:nth-of-type(2) {
+      font-family: "Oxygen", sans-serif;
+      font-size: 16px;
+      color: white;
+      opacity: 70%;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    &__owner {
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      img {
+        width: 36px;
+      }
+      p:nth-of-type(1) {
+        font-family: "Oxygen", sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        flex: 1;
+        color: white;
+        opacity: 70%;
+      }
+      p:nth-of-type(2) {
+        font-family: "Oxygen", sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        color: white;
+        opacity: 70%;
+      }
+    }
+    &--road {
+      background: url("../assets/road.png") no-repeat center/cover;
+    }
+    &--up {
+      background: url("../assets/top.png") no-repeat center/cover;
+    }
+  }
+}
+
+@media (max-width: 990px) {
+  .features {
+    &-wrapper {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .features-wrapper {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

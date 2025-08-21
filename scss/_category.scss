@@ -1,0 +1,40 @@
+.category {
+  background: #fff;
+  &-wrapper {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 104px;
+
+    a span {
+      font-family: "Lora", sans-serif;
+      font-weight: 400;
+      color: $color-py;
+    }
+  }
+}
+
+@media (max-width: 990px) {
+  .category-wrapper {
+    gap: 40px;
+    overflow-x: auto;
+    padding: 0 15px;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .category-wrapper {
+    gap: 20px;
+    overflow-x: auto;
+    padding: 0 10px;
+
+    a span {
+      font-size: 14px;
+    }
+  }
+}

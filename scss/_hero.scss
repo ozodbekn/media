@@ -1,0 +1,33 @@
+.hero {
+  height: 500px;
+  background: url("../assets/escape.png") no-repeat center/cover;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  &-texts {
+    h2 {
+      font-weight: 400;
+      font-size: 50px;
+      letter-spacing: 2px;
+      line-height: 1.5;
+    }
+    p {
+      color: $color-th;
+      font-weight: 400;
+      font-size: 17px;
+      margin-top: 20px;
+      margin-bottom: 31px;
+    }
+    button {
+      width: 167px;
+      height: 44px;
+      background: #dd783f;
+      color: white;
+      border-radius: 3px;
+      font-family: "Oxygen", sans-serif;
+      font-weight: 400;
+      cursor: pointer;
+    }
+  }
+}
